@@ -1,0 +1,5 @@
+<strings>
+    <string id="AppName">Mic Indicator Grid</string>
+    <!-- Each device's own build names its watch (resources-<device id>/strings) -->
+    <string id="Watch">a watch</string>
+</strings>

@@ -1,0 +1,17 @@
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application id="c02ddde9675f46a18b0b057e094271bc" type="watch-app" name="@Strings.AppName" entry="GridApp" version="0.1.0" launcherIcon="@Drawables.LauncherIcon" minApiLevel="6.0.3">
+        <iq:products>
+            <iq:product id="fenix9pro51mm"/>
+            <iq:product id="fenix8solar51mm"/>
+        </iq:products>
+        <iq:permissions>
+            <!-- The microphone only: the watch shows its sign while the app records. No Communications -
+                 nothing can leave the watch -->
+            <iq:uses-permission id="AudioInput"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>
