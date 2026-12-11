@@ -35,9 +35,10 @@ storage, no sound.
 3. On the grid, wait for the watch's microphone sign.
 4. Take a photo of the whole screen, straight on. Press DOWN and take a photo of the data screen.
 5. Press BACK to leave the app (the microphone goes off with it).
-6. Send both photos. Then remove the app on the watch (the file is no longer in `GARMIN/APPS`): in the app
-   list (START from the watch face) highlight **Mic Indicator Grid**, hold UP and choose **Remove from device**
-   (checked on a fēnix 8).
+6. Open an issue on this repository with both photos - or a pull request adding your watch to the *Results*
+   table.
+7. Remove the app on the watch (the file is no longer in `GARMIN/APPS`): in the app list (START from the watch
+   face) highlight **Mic Indicator Grid**, hold UP and choose **Remove from device** (checked on a fēnix 8).
 
 ## Building
 
